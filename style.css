@@ -1,0 +1,481 @@
+/* =========================
+   Willow & Bloom Florist
+   Professional Local Business Design
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Georgia', serif;
+    color: #2d3328;
+    line-height: 1.7;
+    background: #fffaf5;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+
+header {
+    background: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #40513b;
+}
+
+
+nav a {
+    color: #40513b;
+    text-decoration: none;
+    margin: 0 8px;
+    font-size: 0.95rem;
+}
+
+
+nav a:hover {
+    color: #b76e79;
+}
+
+
+.header-call {
+    background: #40513b;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+
+/* =========================
+   HERO
+========================= */
+
+
+.hero {
+
+    min-height: 85vh;
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,0.35),
+    rgba(0,0,0,0.35)
+    ),
+    url("images/hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display:flex;
+    align-items:center;
+
+}
+
+
+.hero-overlay {
+
+    color:white;
+    padding:10%;
+
+    max-width:700px;
+
+}
+
+
+.hero h1 {
+
+    font-size:3rem;
+    margin-bottom:20px;
+
+}
+
+
+.hero p {
+
+    font-size:1.2rem;
+    margin-bottom:30px;
+
+}
+
+
+
+.buttons a {
+
+    display:inline-block;
+    margin-right:10px;
+    padding:14px 25px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+
+}
+
+
+.primary {
+
+    background:#b76e79;
+    color:white;
+
+}
+
+
+.secondary {
+
+    background:white;
+    color:#40513b;
+
+}
+
+
+
+/* =========================
+   GENERAL SECTIONS
+========================= */
+
+
+section {
+
+    padding:70px 8%;
+
+}
+
+
+h2 {
+
+    text-align:center;
+    font-size:2.2rem;
+    margin-bottom:30px;
+    color:#40513b;
+
+}
+
+
+p {
+
+    font-size:1.05rem;
+
+}
+
+
+
+
+.intro,
+.about,
+.areas {
+
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+
+}
+
+
+
+
+/* =========================
+   SERVICES
+========================= */
+
+
+.cards {
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+
+}
+
+
+
+.card {
+
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    text-align:center;
+
+}
+
+
+
+.card h3 {
+
+    color:#40513b;
+    margin-bottom:15px;
+
+}
+
+
+
+/* =========================
+   GALLERY
+========================= */
+
+
+.gallery-grid {
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+
+}
+
+
+.gallery-grid img {
+
+    height:300px;
+    width:100%;
+    object-fit:cover;
+    border-radius:15px;
+
+}
+
+
+
+/* =========================
+   REVIEWS
+========================= */
+
+
+.reviews {
+
+    background:#f4eee6;
+
+}
+
+
+
+.review {
+
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    margin:20px auto;
+    max-width:600px;
+    text-align:center;
+
+}
+
+
+
+
+/* =========================
+   FAQ
+========================= */
+
+
+.faq h3 {
+
+    margin-top:25px;
+    color:#40513b;
+
+}
+
+
+
+/* =========================
+   QUOTE FORM
+========================= */
+
+
+.quote {
+
+    background:#40513b;
+    color:white;
+
+}
+
+
+.quote h2 {
+
+    color:white;
+
+}
+
+
+
+form {
+
+    max-width:600px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+
+}
+
+
+input,
+textarea,
+select {
+
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    font-size:1rem;
+
+}
+
+
+
+textarea {
+
+    height:150px;
+
+}
+
+
+
+button {
+
+    background:#b76e79;
+    color:white;
+    border:none;
+    padding:16px;
+    border-radius:30px;
+    font-size:1rem;
+    font-weight:bold;
+    cursor:pointer;
+
+}
+
+
+
+button:hover {
+
+    background:#9e5964;
+
+}
+
+
+
+/* =========================
+   FOOTER
+========================= */
+
+
+footer {
+
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:40px;
+
+}
+
+
+
+footer a {
+
+    color:white;
+
+}
+
+
+
+/* =========================
+   MOBILE CALL BUTTON
+========================= */
+
+
+.mobile-call {
+
+    display:none;
+
+}
+
+
+
+
+
+/* =========================
+   MOBILE DESIGN
+========================= */
+
+
+@media(max-width:768px){
+
+
+header {
+
+    flex-wrap:wrap;
+    gap:15px;
+
+}
+
+
+nav {
+
+    width:100%;
+    text-align:center;
+
+}
+
+
+.hero h1 {
+
+    font-size:2.2rem;
+
+}
+
+
+
+.mobile-call {
+
+    display:block;
+    position:fixed;
+    bottom:20px;
+    left:20px;
+    right:20px;
+
+    background:#b76e79;
+    color:white;
+
+    text-align:center;
+
+    padding:15px;
+
+    border-radius:30px;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    z-index:999;
+
+}
+
+
+}

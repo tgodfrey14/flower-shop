@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>
+Willow & Bloom Florist | Flower Delivery Wandsworth SW18
+</title>
+
+<meta name="description" content="Luxury florist in Wandsworth SW18 offering beautiful bouquets, wedding flowers, event arrangements and local flower delivery. Request your free quote today.">
+
+<meta name="keywords" content="florist Wandsworth, flower delivery SW18, wedding flowers Wandsworth, local florist London">
+
+
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<div class="logo">
+🌸 Willow & Bloom
+</div>
+
+
+<nav>
+
+<a href="#services">Services</a>
+
+<a href="#gallery">Gallery</a>
+
+<a href="#reviews">Reviews</a>
+
+<a href="#contact">Contact</a>
+
+</nav>
+
+
+<a href="tel:02081234567" class="header-call">
+📞 020 8123 4567
+</a>
+
+
+</header>
+
+
+
+
+
+<section class="hero">
+
+
+<div class="hero-overlay">
+
+
+<h1>
+Beautiful Flowers Created Locally In Wandsworth
+</h1>
+
+
+<p>
+Luxury bouquets, wedding flowers and thoughtful arrangements designed by your local SW18 florist.
+</p>
+
+
+
+<div class="buttons">
+
+<a href="tel:02081234567" class="primary">
+Call For A Free Quote
+</a>
+
+
+<a href="#quote" class="secondary">
+Request A Quote
+</a>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<section class="intro">
+
+
+<h2>
+Your Trusted Local Florist In SW18
+</h2>
+
+
+<p>
+At Willow & Bloom, we create beautiful handcrafted flowers for every occasion. From romantic bouquets to unforgettable weddings, our experienced florists provide fresh, personalised arrangements throughout Wandsworth and South West London.
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+<section id="services" class="services">
+
+
+<h2>
+Our Services
+</h2>
+
+
+
+<div class="cards">
+
+
+
+<div class="card">
+
+<h3>
+💐 Bespoke Bouquets
+</h3>
+
+<p>
+Hand-designed seasonal bouquets made with fresh flowers and personal touches.
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+💍 Wedding Flowers
+</h3>
+
+<p>
+Elegant bridal flowers, venue decoration and complete wedding packages.
+</p>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h3>
+🚚 Same Day Delivery
+</h3>
+
+<p>
+Reliable flower delivery across Wandsworth, SW18 and surrounding areas.
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section class="about">
+
+
+<h2>
+Flowers Made With Care
+</h2>
+
+
+<p>
+Every arrangement is carefully designed by our florists using fresh, seasonal flowers. Whether you're celebrating a special moment or sending a thoughtful gift, we create flowers that leave a lasting impression.
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+<section id="gallery" class="gallery">
+
+
+<h2>
+Our Recent Work
+</h2>
+
+
+<div class="gallery-grid">
+
+
+<div>
+<img src="images/bouquet.jpg" alt="Luxury flower bouquet Wandsworth">
+</div>
+
+
+<div>
+<img src="images/wedding.jpg" alt="Wedding flowers Wandsworth">
+</div>
+
+
+<div>
+<img src="images/shop.jpg" alt="Local florist shop">
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section class="areas">
+
+
+<h2>
+Serving Wandsworth & Surrounding Areas
+</h2>
+
+
+<p>
+We provide flowers and delivery throughout:
+
+<br><br>
+
+Wandsworth • SW18 • Putney • Earlsfield • Wimbledon • South West London
+
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+<section id="reviews" class="reviews">
+
+
+<h2>
+Customer Reviews
+</h2>
+
+
+
+<div class="review">
+
+⭐⭐⭐⭐⭐
+
+<p>
+"The bouquet was absolutely stunning. Beautiful flowers and amazing service."
+</p>
+
+<strong>
+Sarah - Wandsworth
+</strong>
+
+</div>
+
+
+
+<div class="review">
+
+⭐⭐⭐⭐⭐
+
+<p>
+"Willow & Bloom created our wedding flowers perfectly. Highly recommended."
+</p>
+
+<strong>
+Emma - SW18
+</strong>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+<section class="faq">
+
+
+<h2>
+Frequently Asked Questions
+</h2>
+
+
+
+<h3>
+Do you deliver flowers in SW18?
+</h3>
+
+<p>
+Yes, we provide local flower delivery throughout Wandsworth and surrounding areas.
+</p>
+
+
+
+<h3>
+Can I order wedding flowers?
+</h3>
+
+<p>
+Yes, we create personalised wedding flower packages for venues and ceremonies.
+</p>
+
+
+
+<h3>
+How quickly can I receive flowers?
+</h3>
+
+<p>
+Same-day delivery may be available depending on availability.
+</p>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<section id="quote" class="quote">
+
+
+<h2>
+Request Your Free Flower Quote
+</h2>
+
+
+<p>
+Tell us what you need and our team will get back to you.
+</p>
+
+
+
+
+<form>
+
+
+<input type="text" placeholder="Your Name" required>
+
+
+<input type="tel" placeholder="Phone Number" required>
+
+
+<input type="email" placeholder="Email Address">
+
+
+<select>
+
+<option>
+Select service
+</option>
+
+<option>
+Wedding Flowers
+</option>
+
+<option>
+Bouquet
+</option>
+
+<option>
+Event Flowers
+</option>
+
+<option>
+Other
+</option>
+
+
+</select>
+
+
+<textarea placeholder="Tell us about your requirements"></textarea>
+
+
+
+<button>
+Send Quote Request
+</button>
+
+
+
+</form>
+
+
+
+</section>
+
+
+
+
+
+
+
+<footer id="contact">
+
+
+<h2>
+Willow & Bloom Florist
+</h2>
+
+
+<p>
+Wandsworth SW18
+</p>
+
+
+<a href="tel:02081234567">
+📞 020 8123 4567
+</a>
+
+
+
+<p>
+© 2026 Willow & Bloom Florist
+</p>
+
+
+</footer>
+
+
+
+
+
+
+
+<a class="mobile-call" href="tel:02081234567">
+
+📞 Call Now
+
+</a>
+
+
+
+</body>
+
+</html>
